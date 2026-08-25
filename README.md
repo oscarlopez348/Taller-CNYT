@@ -12,17 +12,17 @@ Este repositorio contiene la implementación en Python de una librería para rea
 
 ## 📋 Tabla de Contenidos
 
-- [Descripción General](#descripción-general)
-- [Requisitos e Instalación](#requisitos-e-instalación)
+- [Descripción General](#descripcion-general)
+- [Requisitos e Instalación](#requisitos-e-instalacion)
 - [Estructura del Repositorio](#estructura-del-repositorio)
-- [Operaciones Implementadas](#operaciones-implementadas)
-- [Buenas Prácticas Numéricas](#buenas-prácticas-y-criterios-numéricos)
-- [Entrada Dinámica de Datos](#entrada-dinámica-de-datos)
-- [Ejemplo de Ejecución](#ejemplo-de-ejecución)
+- [Explicación de las Operaciones Implementadas](#explicacion-de-las-operaciones-implementadas)
+- [Buenas Prácticas y Criterios Numéricos](#buenas-practicas-y-criterios-numericos)
+- [Entrada Dinámica de Datos](#entrada-dinamica-de-datos)
+- [Ejemplo de Ejecución](#ejemplo-de-ejecucion)
 
 ---
 
-## 📖 Descripción General
+## Descripcion General
 
 El objetivo de este proyecto es proveer un conjunto de funciones modulares y reutilizables para el cómputo de operaciones de álgebra lineal sobre el campo de los números complejos ($\mathbb{C}$). 
 
@@ -30,7 +30,7 @@ Se incluyen validaciones de propiedades estructurales de matrices (como matrices
 
 ---
 
-## 🛠️ Requisitos e Instalación
+## Requisitos e Instalacion
 
 Para ejecutar los notebooks de Jupyter o scripts de Python incluidos en este repositorio, asegúrate de contar con Python 3.8 o superior y NumPy instalado:
 
