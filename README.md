@@ -12,13 +12,13 @@ Este repositorio contiene la implementación en Python de una librería para rea
 
 ## 📋 Tabla de Contenidos
 
-- [Descripción General](#-descripción-general)
-- [Requisitos e Instalación](#-requisitos-e-instalación)
-- [Estructura del Repositorio](#-estructura-del-repositorio)
-- [Operaciones Implementadas](#-operaciones-implementadas)
-- [Buenas Prácticas Numéricas](#-buenas-prácticas-numéricas)
-- [Entrada Dinámica de Datos](#-entrada-dinámica-de-datos)
-- [Ejemplo de Ejecución](#-ejemplo-de-ejecución)
+- [Descripción General](#descripción-general)
+- [Requisitos e Instalación](#requisitos-e-instalación)
+- [Estructura del Repositorio](#estructura-del-repositorio)
+- [Operaciones Implementadas](#operaciones-implementadas)
+- [Buenas Prácticas Numéricas](#buenas-prácticas-y-criterios-numéricos)
+- [Entrada Dinámica de Datos](#entrada-dinámica-de-datos)
+- [Ejemplo de Ejecución](#ejemplo-de-ejecución)
 
 ---
 
