@@ -1,16 +1,10 @@
-# Taller-CNYT
-
 # Librería de Álgebra Lineal Compleja en Python
-
-![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)
-![Library](https://img.shields.io/badge/library-NumPy-green)
-![Status](https://img.shields.io/badge/status-Completed-success)
 
 Este repositorio contiene la implementación en Python de una librería para realizar operaciones algebraicas sobre espacios vectoriales y matriciales complejos, utilizando el tipo nativo `complex` y la librería `NumPy`.
 
 ---
 
-## 📋 Tabla de Contenidos
+## Tabla de Contenidos
 
 - [Descripción General](#descripcion-general)
 - [Requisitos e Instalación](#requisitos-e-instalacion)
